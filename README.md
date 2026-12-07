@@ -1,0 +1,2 @@
+MTR040HT04A-V1   
+# MGD-LCD-show
